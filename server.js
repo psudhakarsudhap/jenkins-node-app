@@ -5,7 +5,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 app.get("/", (req, res) => {
-  res.send("Updated Node.js application using Jenkins CI/CD!*************");
+  res.send(
+    "Updated Node.js application using Jenkins CI/CD!*************################",
+  );
 });
 
 app.get("/api/students", (req, res) => {
