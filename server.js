@@ -15,6 +15,7 @@ app.get("/api/students", (req, res) => {
     { id: 1, name: "Ravi", branch: "CSE" },
     { id: 2, name: "Kiran", branch: "AIML" },
     { id: 3, name: "Sita", branch: "CSE" },
+    { id: 4, name: "John", branch: "ECE" }
   ]);
 });
 
